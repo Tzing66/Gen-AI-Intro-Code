@@ -17,7 +17,7 @@ It loads an **instruction-tuned model** (TinyLlama-Chat) and lets you experiment
 
 ---
 
-## ⚙️ How It Works
+##  How It Works
 - **Chat formatting**: wraps your text into a *system* + *user* style so the model replies like an assistant.  
 - **Generation function**: takes your prompt and produces new text with controllable length & creativity.  
 - **Temperature, top-p, top-k**: parameters that balance predictability vs. imagination in the output.  
